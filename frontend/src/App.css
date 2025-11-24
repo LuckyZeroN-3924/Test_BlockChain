@@ -1,0 +1,11 @@
+/* src/App.css */
+
+/* Cho root full chiều rộng, không căn giữa, bỏ max-width */
+#root {
+  min-height: 100vh;
+}
+
+/* Nếu không dùng logo, card, read-the-docs thì có thể xóa luôn.
+   Giữ lại trống cũng không sao. */
+
+/* Bạn có thể thêm style global khác ở đây nếu cần. */
